@@ -36,22 +36,6 @@ Projet Arduino pour ESP32 permettant de piloter une pompe solaire, surveiller le
 
 Les broches sont definies dans `Projet_pompage_esp32_a/Config.h`.
 
-| Fonction | GPIO ESP32 |
-|---|---:|
-| Debitmetre | 27 |
-| Tension batterie | 34 |
-| Trig ultrason | 4 |
-| Echo ultrason | 5 |
-| Relais pompe | 18 |
-| Buzzer | 19 |
-| Bouton mode | 33 |
-| Bouton demarrage | 25 |
-| Bouton arret | 26 |
-| LED automatique | 14 |
-| LED pompe | 12 |
-| LED Wi-Fi | 13 |
-| SDA I2C | 21 |
-| SCL I2C | 22 |
 
 ## Structure du projet
 
@@ -150,3 +134,5 @@ Avant l'ecriture du firmware, le programme coupe immediatement la pompe et sauve
 - Verifier les calibres du diviseur de tension.
 - Ne lancer une pompe que si les protections contre le manque d'eau et les surintensites sont valides.
 - Tester d'abord le programme avec une charge peu risquee.
+
+Auteur : Juste Kocou [https://www.linkedin.com/in/juste-kocou/]
